@@ -218,6 +218,8 @@ rules:
   - RULE-SET,disney_domain,GlobalMedia
   - RULE-SET,hbo_domain,GlobalMedia
   - RULE-SET,primevideo_domain,GlobalMedia
+  - RULE-SET,javdb_domain,GlobalMedia
+  - DOMAIN-KEYWORD,javdb,GlobalMedia
   - RULE-SET,bahamut_domain,Bahamut
   - RULE-SET,paypal_domain,Proxy
   - RULE-SET,games_cn,DIRECT
@@ -258,6 +260,7 @@ rule-providers:
   disney_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/disney.mrs"}
   hbo_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/hbo.mrs"}
   primevideo_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/primevideo.mrs"}
+  javdb_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/javdb.mrs"}
   bahamut_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bahamut.mrs"}
   paypal_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/paypal.mrs"}
   onedrive_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/onedrive.mrs"}
